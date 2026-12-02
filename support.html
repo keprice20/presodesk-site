@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PresoDesk Support</title>
+<meta name="description" content="PresoDesk is a Mac teleprompter that follows your voice, drives your PowerPoint slideshow and shows your OBS status, right under your camera.">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><img src="img/icon.png" alt="">PresoDesk</a>
+  <div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+</nav>
+<div class="band"><main>
+<h1>Support</h1>
+<p class="meta">Help for PresoDesk on Mac</p>
+<div class="panel"><p><strong>Need help or have an idea?</strong> <a href="https://github.com/keprice20/presodesk-site/issues/new">Open a request on GitHub</a>, or send feedback from the TestFlight app. Please include your macOS version and the PresoDesk version (PresoDesk menu, About PresoDesk). Every message is read.</p></div>
+
+<h2>Common questions</h2>
+<details open><summary>The teleprompter doesn't move when I speak</summary>
+<p>Click <b>Listen</b> on the teleprompter's top strip (or press ⌃⌥Space). The green bar next to it should move when you talk. The first time, allow the microphone and speech recognition. If you said no, turn them on in System Settings, Privacy &amp; Security, Microphone and Speech Recognition. Voice tracking needs on-device dictation: turn on Dictation in System Settings, Keyboard to download it. Starting the presentation from PresoDesk also starts listening.</p></details>
+<details><summary>How do I connect to OBS?</summary>
+<p>In OBS Studio (version 28 or later), choose Tools, WebSocket Server Settings, and turn on Enable WebSocket server. Click Show Connect Info, then copy the port and password into PresoDesk's Settings, OBS, and click Save and Test Connection. Keep OBS open; PresoDesk reconnects by itself when OBS restarts.</p></details>
+<details><summary>My deck won't import</summary>
+<p>Decks with a sensitivity label or a password are encrypted, so their notes can't be read from the file. Open the deck in PowerPoint and click <b>Import from Open Deck</b> in PresoDesk. The same button works for older .ppt files and for Keynote decks.</p></details>
+<details><summary>Slides don't change in PowerPoint</summary>
+<p>Start the slideshow from PresoDesk (Start Presentation) or in PowerPoint. The first time, macOS asks whether PresoDesk may control PowerPoint; click OK. If you said no, turn it on in System Settings, Privacy &amp; Security, Automation, PresoDesk.</p></details>
+<details><summary>How do I hide or bring back the teleprompter?</summary>
+<p>Click the × on the teleprompter's strip, or press ⌃⌥T. Bring it back with ⌃⌥T or from the PresoDesk icon in the menu bar.</p></details>
+<details><summary>Does voice tracking ever change my slide?</summary>
+<p>No. At the end of a slide's script it waits. Slides change only when you press Next, Previous or a shortcut.</p></details>
+<details><summary>How do I import from Google Slides?</summary>
+<p>Download the deck as PowerPoint (File, Download, Microsoft PowerPoint) and import the file, or paste the deck's link in Import Google Slides. Links work for decks shared with "Anyone with the link", or for your own decks after you sign in with Google.</p></details>
+<details><summary>Can I format my script?</summary>
+<p>Yes. Put <b>**two asterisks**</b> around words to make them bold, and type [pause] (or a line with just //) for a pause mark. Edits save automatically.</p></details>
+<details><summary>What happens to my data?</summary>
+<p>It stays on your Mac. Speech recognition runs on your Mac and PresoDesk collects nothing. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+
+<footer><span>PresoDesk is made by Ken Price, an independent developer.</span><span><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a></span></footer>
+</main></div>
+</body>
+</html>
